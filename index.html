@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a111d">
+  <meta name="description" content="Fitness Club Gym in Manish Nagar, Nagpur. Explore the gym, check opening hours and contact the team about training and membership.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://YOUR-DOMAIN.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fitness Club Gym | Manish Nagar, Nagpur">
+  <meta property="og:description" content="Your neighbourhood training ground in Manish Nagar. Get in touch to enquire about training and membership.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1600&amp;q=85">
+  <title>Fitness Club Gym | Manish Nagar, Nagpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a111d;
+      --panel: #121d2b;
+      --panel-soft: #1b2a3d;
+      --paper: #eeeee8;
+      --white: #fafaf6;
+      --muted: #a9b5c5;
+      --line: rgba(255,255,255,.13);
+      --accent: #ff5b2e;
+      --accent-dark: #de481d;
+      --sans: "Barlow", sans-serif;
+      --display: "Barlow Condensed", sans-serif;
+      --serif: "Barlow Condensed", sans-serif;
+      --width: 1240px;
+      --nav-height: 78px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-height) + 18px); }
+    body { margin: 0; background: var(--bg); color: var(--white); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    body.no-scroll { overflow: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea, select { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    img { display: block; max-width: 100%; }
+    [hidden] { display: none !important; }
+    .wrap { width: min(var(--width), calc(100% - 64px)); margin-inline: auto; }
+    .section { padding: 108px 0; }
+    .section.alt { background: #101a28; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--accent); font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+    .eyebrow::before { width: 23px; height: 1px; background: currentColor; content: ""; }
+    .section-title { margin: 16px 0 0; font-family: var(--display); font-size: clamp(36px, 5vw, 66px); font-weight: 500; letter-spacing: -.075em; line-height: 1.04; }
+    .section-title .serif { color: var(--accent); font-family: var(--serif); font-weight: 400; font-style: italic; letter-spacing: -.04em; }
+    .section-intro { max-width: 520px; margin: 18px 0 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 32px; margin-bottom: 42px; }
+    .section-head .section-intro { max-width: 365px; margin-bottom: 4px; }
+    .btn { display: inline-flex; min-height: 49px; align-items: center; justify-content: center; gap: 11px; padding: 0 20px; border: 1px solid var(--accent); border-radius: 2px; background: var(--accent); color: #101722; cursor: pointer; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-align: center; text-transform: uppercase; transition: transform .2s, background .2s, color .2s; }
+    .btn:hover { transform: translateY(-2px); background: #ff805a; }
+    .btn-outline { background: transparent; color: var(--white); }
+    .btn-outline:hover { background: var(--accent); color: #101722; }
+    .btn-dark { border-color: var(--line); background: transparent; color: var(--white); }
+    .btn-dark:hover { border-color: var(--accent); background: var(--accent); color: #101722; }
+    .btn i { font-size: 12px; }
+    .tag { display: inline-flex; align-items: center; gap: 7px; padding: 7px 9px; border: 1px solid rgba(255,91,46,.4); color: var(--accent); font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+
+    /* Navigation */
+    .site-header { position: sticky; z-index: 20; top: 0; border-bottom: 1px solid transparent; background: rgba(10,17,29,.92); backdrop-filter: blur(18px); transition: border-color .2s; }
+    .site-header.scrolled { border-color: var(--line); }
+    .nav { min-height: var(--nav-height); display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .brand { display: inline-flex; flex: none; align-items: center; gap: 11px; }
+    .brand-mark { display: block; width: 48px; height: 48px; flex: none; border: 0; border-radius: 50%; background: #fff; object-fit: contain; }
+    .brand-name { font-family: var(--display); font-size: 10px; font-weight: 800; letter-spacing: .11em; line-height: 1.4; text-transform: uppercase; }
+    .brand-name small { display: block; color: var(--muted); font-size: 8px; font-weight: 500; letter-spacing: .2em; }
+    .nav-links { display: flex; align-items: center; gap: clamp(12px, 1.7vw, 25px); }
+    .nav-links > a:not(.btn) { color: #d7e0eb; font-size: 11px; transition: color .2s; }
+    .nav-links > a:not(.btn):hover { color: var(--accent); }
+    .nav-links .btn { min-height: 40px; padding-inline: 15px; font-size: 9px; }
+    .menu-toggle { display: none; width: 43px; height: 43px; border: 1px solid var(--line); background: transparent; color: var(--white); cursor: pointer; }
+
+    /* Hero */
+    .hero { position: relative; min-height: min(810px, calc(100svh - var(--nav-height))); min-height: max(650px, min(810px, calc(100svh - var(--nav-height)))); display: flex; align-items: end; overflow: hidden; background: #111d2e; }
+    .hero::before { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(7,14,25,.89) 0%, rgba(7,14,25,.66) 43%, rgba(7,14,25,.23) 100%), linear-gradient(0deg, rgba(7,14,25,.82), transparent 52%), url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2200&q=88") center 48% / cover; content: ""; }
+    .hero-content { position: relative; z-index: 1; width: 100%; padding: 105px 0 48px; text-align: center; }
+    .hero-photo-note { position: absolute; z-index: 2; top: 17px; right: max(32px, calc((100% - var(--width)) / 2)); color: rgba(255,255,255,.62); font-size: 8px; letter-spacing: .12em; text-transform: uppercase; }
+    .hero-kicker { display: inline-flex; align-items: center; gap: 11px; color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+    .hero-kicker i { font-size: 13px; }
+    .hero h1 { max-width: 1100px; margin: 22px auto 20px; font-family: var(--display); font-size: clamp(72px, 11vw, 148px); font-weight: 800; letter-spacing: -.035em; line-height: .84; text-transform: uppercase; }
+    .hero h1 em { color: var(--accent); font-family: var(--serif); font-weight: 600; font-style: italic; letter-spacing: -.025em; }
+    .hero-copy { max-width: 465px; margin: 0 auto; color: rgba(255,255,255,.78); font-size: 15px; line-height: 1.85; }
+    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 11px; margin-top: 30px; }
+    .hero-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px clamp(20px, 4vw, 58px); margin-top: 60px; padding-top: 17px; border-top: 1px solid rgba(255,255,255,.24); color: rgba(255,255,255,.72); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    .hero-meta span { display: inline-flex; align-items: center; gap: 9px; }
+    .hero-meta i { color: var(--accent); }
+    .hero-meta strong { color: white; font-weight: 600; }
+    .rating-stars { color: var(--accent); letter-spacing: .13em; }
+
+    /* Business highlights / about */
+    .stats { background: var(--accent); color: #101722; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .stat { min-height: 102px; display: flex; align-items: center; justify-content: center; gap: 13px; border-right: 1px solid rgba(16,23,34,.2); }
+    .stat:first-child { border-left: 1px solid rgba(16,23,34,.2); }
+    .stat strong { font-family: var(--display); font-size: 31px; font-weight: 700; letter-spacing: -.07em; }
+    .stat span { max-width: 110px; color: rgba(16,23,34,.76); font-size: 10px; font-weight: 700; letter-spacing: .08em; line-height: 1.5; text-transform: uppercase; }
+    .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 11%; align-items: start; }
+    .about-copy { padding-top: 35px; }
+    .about-copy p { margin: 0 0 18px; color: var(--muted); font-size: 13px; line-height: 1.95; }
+    .about-points { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin-top: 31px; }
+    .about-point { display: flex; align-items: center; gap: 11px; color: #e3eaf2; font-size: 12px; }
+    .about-point i { color: var(--accent); }
+
+    /* Image card sections */
+    .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .image-card { position: relative; min-height: 350px; display: flex; align-items: end; overflow: hidden; background: #1b2a3d; }
+    .image-card::before { position: absolute; z-index: 1; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.84), rgba(0,0,0,.06) 76%); content: ""; pointer-events: none; }
+    .image-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .65s cubic-bezier(.2,.7,.2,1); }
+    .image-card:hover > img { transform: scale(1.05); }
+    .image-card-content { position: relative; z-index: 1; width: 100%; padding: 25px; }
+    .image-card .card-num { color: var(--accent); font-size: 9px; font-weight: 700; letter-spacing: .18em; }
+    .image-card h3 { margin: 18px 0 8px; font-family: var(--display); font-size: 25px; font-weight: 500; letter-spacing: -.055em; }
+    .image-card p { max-width: 295px; margin: 0; color: rgba(255,255,255,.7); font-size: 11px; line-height: 1.75; }
+    .card-grid.programs { grid-template-columns: repeat(3, 1fr); }
+    .program-card { min-height: 245px; padding: 23px; border: 1px solid var(--line); background: var(--panel); transition: transform .25s, border-color .25s; }
+    .program-card:hover { transform: translateY(-4px); border-color: rgba(255,91,46,.55); }
+    .program-card i { color: var(--accent); font-size: 19px; }
+    .program-card h3 { margin: 25px 0 9px; font-family: var(--display); font-size: 20px; font-weight: 600; letter-spacing: -.05em; }
+    .program-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.75; }
+    .sample-note { margin: 20px 0 0; color: var(--muted); font-size: 10px; line-height: 1.7; }
+
+    /* Membership */
+    .plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
+    .plan-card { position: relative; padding: 25px 21px; border: 1px solid var(--line); background: var(--panel); }
+    .plan-card.featured { border-color: var(--accent); background: #1b2635; }
+    .plan-card .plan-badge { position: absolute; top: -1px; right: 16px; padding: 7px 9px; background: var(--accent); color: #101722; font-size: 8px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .plan-card h3 { margin: 0; font-family: var(--display); font-size: 18px; font-weight: 600; }
+    .plan-duration { margin: 5px 0 20px; color: var(--muted); font-size: 10px; }
+    .plan-price { margin: 0 0 3px; font-family: var(--display); font-size: 33px; font-weight: 700; letter-spacing: -.07em; }
+    .plan-price small { font-family: var(--sans); font-size: 10px; font-weight: 500; letter-spacing: 0; }
+    .plan-label { margin: 0 0 20px; color: var(--accent); font-size: 8px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .plan-benefits { display: grid; gap: 12px; min-height: 95px; margin: 0 0 20px; padding: 17px 0 0; border-top: 1px solid var(--line); list-style: none; }
+    .plan-benefits li { display: flex; align-items: start; gap: 8px; color: #d4d5ce; font-size: 10px; line-height: 1.5; }
+    .plan-benefits i { margin-top: 2px; color: var(--accent); font-size: 10px; }
+    .plan-card .btn { width: 100%; min-height: 43px; font-size: 9px; }
+
+    /* Trainers, transformation, reviews */
+    .trainer-card { border: 1px solid var(--line); background: var(--panel); }
+    .trainer-card img { height: 280px; object-fit: cover; filter: saturate(.72); }
+    .trainer-info { padding: 19px; }
+    .trainer-info h3 { margin: 0 0 6px; font-family: var(--display); font-size: 18px; font-weight: 600; }
+    .trainer-info p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.7; }
+    .trainer-info .tag { margin-bottom: 12px; }
+    .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .story-card { min-height: 280px; display: flex; flex-direction: column; justify-content: space-between; padding: 27px; border: 1px solid var(--line); background: linear-gradient(145deg, #1c2a3b, #101722); }
+    .story-card .story-mark { color: var(--accent); font-family: var(--serif); font-size: 42px; line-height: .6; }
+    .story-card h3 { margin: 25px 0 8px; font-family: var(--display); font-size: 23px; letter-spacing: -.05em; }
+    .story-card p { max-width: 470px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
+    .story-card .tag { align-self: start; margin-top: 20px; }
+    .review-panel { display: grid; grid-template-columns: .75fr 1.25fr; gap: 35px; padding: 36px; border: 1px solid var(--line); background: var(--panel); }
+    .review-score { display: flex; flex-direction: column; justify-content: center; padding-right: 28px; border-right: 1px solid var(--line); }
+    .review-score strong { font-family: var(--display); font-size: 76px; font-weight: 600; letter-spacing: -.1em; line-height: 1; }
+    .review-score .rating-stars { margin: 11px 0; font-size: 15px; }
+    .review-score span:last-child { color: var(--muted); font-size: 10px; }
+    .review-copy { display: flex; flex-direction: column; justify-content: center; }
+    .review-copy h3 { margin: 0 0 12px; font-family: var(--display); font-size: 22px; font-weight: 600; letter-spacing: -.04em; }
+    .review-copy p { margin: 0 0 21px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+
+    /* Gallery */
+    .gallery { display: grid; grid-template-columns: 1.3fr .8fr .8fr; grid-auto-rows: 225px; gap: 12px; }
+    .gallery-item { position: relative; overflow: hidden; border: 0; background: #172235; cursor: zoom-in; padding: 0; text-align: left; }
+    .gallery-item:first-child { grid-row: span 2; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.78); transition: transform .55s, filter .3s; }
+    .gallery-item:hover img { transform: scale(1.05); filter: saturate(1); }
+    .gallery-item span { position: absolute; right: 11px; bottom: 11px; left: 11px; display: flex; align-items: center; justify-content: space-between; padding: 11px 12px; background: rgba(16,17,15,.82); color: white; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+    .gallery-item span i { color: var(--accent); }
+    .lightbox { position: fixed; z-index: 60; inset: 0; display: grid; place-items: center; padding: 55px 20px; background: rgba(0,0,0,.93); }
+    .lightbox img { max-width: min(1050px, 90vw); max-height: 80vh; object-fit: contain; }
+    .lightbox-close { position: absolute; top: 18px; right: 22px; display: grid; width: 46px; height: 46px; place-items: center; border: 1px solid var(--line); background: transparent; color: white; cursor: pointer; font-size: 19px; }
+    .lightbox-caption { position: absolute; bottom: 20px; color: white; font-size: 11px; }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 1fr .9fr; gap: 8%; }
+    .contact-list { display: grid; gap: 0; margin-top: 32px; }
+    .contact-row { display: grid; grid-template-columns: 115px 1fr; gap: 17px; padding: 17px 0; border-bottom: 1px solid var(--line); }
+    .contact-label { padding-top: 2px; color: #9aa8bb; font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .contact-value { color: #ededeb; font-size: 11px; line-height: 1.8; overflow-wrap: anywhere; }
+    .contact-value a { text-decoration: underline; text-decoration-color: rgba(255,255,255,.28); text-underline-offset: 4px; }
+    .contact-value a:hover { color: var(--accent); }
+    .hours-grid { display: grid; grid-template-columns: 1fr auto; gap: 6px 15px; max-width: 330px; }
+    .hours-grid span:nth-child(odd) { color: var(--muted); }
+    .hours-grid span:nth-child(even) { text-align: right; }
+    .hours-grid .closed { color: var(--accent); }
+    .map-card { position: relative; min-height: 440px; overflow: hidden; border: 1px solid var(--line); background: #172235; }
+    .map-card iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(1) contrast(.92) brightness(.78); }
+    .map-cta { position: absolute; right: 13px; bottom: 13px; left: 13px; display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 15px 17px; background: var(--accent); color: #101722; }
+    .map-cta strong { display: block; margin-bottom: 3px; font-family: var(--display); font-size: 12px; }
+    .map-cta small { color: rgba(16,23,34,.76); font-size: 9px; }
+    .map-cta i { flex: none; }
+    .contact-form { margin-top: 31px; padding: 24px; border: 1px solid var(--line); background: var(--panel); }
+    .contact-form h3 { margin: 0 0 7px; font-family: var(--display); font-size: 19px; }
+    .contact-form > p { margin: 0 0 19px; color: var(--muted); font-size: 10px; line-height: 1.7; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+    .form-field { display: grid; gap: 7px; }
+    .form-field.full { grid-column: 1 / -1; }
+    .form-field label { color: #d9dad4; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .form-field input, .form-field textarea, .form-field select { width: 100%; min-height: 43px; padding: 11px 12px; border: 1px solid rgba(255,255,255,.16); border-radius: 0; outline: none; background: #0c1522; color: white; font-size: 12px; }
+    .form-field textarea { min-height: 90px; resize: vertical; }
+    .form-field input:focus, .form-field textarea:focus, .form-field select:focus { border-color: var(--accent); }
+    .contact-form .btn { width: 100%; margin-top: 15px; }
+    .form-status { min-height: 18px; margin: 12px 0 0; color: var(--accent); font-size: 10px; line-height: 1.6; }
+    .form-note { margin: 8px 0 0; color: #898b82; font-size: 9px; line-height: 1.6; }
+
+    /* Footer, fixed actions, reveal */
+    .footer { padding: 27px 0; border-top: 1px solid var(--line); background: #080e17; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted); font-size: 9px; letter-spacing: .06em; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .footer a:hover { color: var(--accent); }
+    .social-links { display: flex; gap: 10px; margin-top: 20px; }
+    .social-links a { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid var(--line); color: var(--white); transition: color .2s, border-color .2s; }
+    .social-links a:hover { border-color: var(--accent); color: var(--accent); }
+    .float-actions { position: fixed; z-index: 15; right: 20px; bottom: 20px; display: grid; gap: 9px; }
+    .float-action { display: grid; width: 49px; height: 49px; place-items: center; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; background: var(--accent); color: #101722; box-shadow: 0 8px 26px rgba(0,0,0,.28); font-size: 19px; transition: transform .2s; }
+    .float-action:hover { transform: translateY(-3px); }
+    .float-action.back-top { background: #1b2a3d; color: white; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (max-width: 1020px) {
+      .nav-links { gap: 14px; }
+      .nav-links > a:not(.btn) { font-size: 9px; }
+      .plans { grid-template-columns: repeat(2, 1fr); }
+      .trainer-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 760px) {
+      :root { --nav-height: 68px; }
+      html { scroll-padding-top: 80px; }
+      .wrap { width: min(100% - 38px, var(--width)); }
+      .section { padding: 76px 0; }
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-links { position: absolute; top: var(--nav-height); right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 8px 20px 19px; border-bottom: 1px solid var(--line); background: #0c1522; }
+      .nav-links.open { display: flex; flex-direction: column; }
+      .nav-links > a:not(.btn) { padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 11px; }
+      .nav-links .btn { margin-top: 13px; }
+      .hero { min-height: 690px; min-height: max(650px, calc(92svh - var(--nav-height))); }
+      .hero::before { background-position: 59% center; }
+      .hero-content { padding: 72px 0 30px; }
+      .hero-photo-note { top: 13px; right: 19px; font-size: 7px; }
+      .hero h1 { font-size: clamp(58px, 15vw, 91px); }
+      .hero-copy { max-width: 390px; font-size: 12px; }
+      .hero-meta { justify-content: flex-start; gap: 11px 20px; margin-top: 43px; font-size: 8px; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .stat { min-height: 80px; gap: 10px; border-bottom: 1px solid rgba(16,23,34,.2); }
+      .stat:first-child { border-left: 1px solid rgba(16,23,34,.2); }
+      .stat:nth-child(odd) { border-left: 1px solid rgba(16,23,34,.2); }
+      .stat:nth-child(even) { border-right: 1px solid rgba(16,23,34,.2); }
+      .stat strong { font-size: 25px; }
+      .stat span { font-size: 8px; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 24px; }
+      .about-copy { padding-top: 0; }
+      .about-copy p { font-size: 12px; }
+      .section-head { display: block; margin-bottom: 28px; }
+      .section-head .section-intro { margin-top: 15px; }
+      .card-grid, .card-grid.programs { grid-template-columns: 1fr; }
+      .image-card { min-height: 330px; }
+      .program-card { min-height: 0; }
+      .plans { grid-template-columns: 1fr 1fr; gap: 9px; }
+      .plan-card { padding: 19px 15px; }
+      .plan-card h3 { font-size: 15px; }
+      .plan-price { font-size: 28px; }
+      .plan-benefits { min-height: 116px; }
+      .trainer-grid { grid-template-columns: 1fr 1fr; }
+      .trainer-card img { height: 210px; }
+      .story-grid { grid-template-columns: 1fr; }
+      .story-card { min-height: 240px; padding: 23px; }
+      .review-panel { grid-template-columns: 1fr; gap: 20px; padding: 23px; }
+      .review-score { align-items: center; padding: 0 0 20px; border-right: 0; border-bottom: 1px solid var(--line); }
+      .review-score strong { font-size: 62px; }
+      .review-copy { text-align: center; }
+      .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 165px; gap: 8px; }
+      .gallery-item:first-child { grid-row: span 2; }
+      .gallery-item span { right: 6px; bottom: 6px; left: 6px; padding: 8px; font-size: 7px; }
+      .contact-row { grid-template-columns: 88px 1fr; gap: 11px; }
+      .map-card { min-height: 350px; }
+      .footer { padding-bottom: 94px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .float-actions { right: 12px; bottom: 12px; display: flex; flex-direction: row-reverse; gap: 7px; }
+      .float-action { width: 45px; height: 45px; font-size: 17px; }
+    }
+
+    @media (max-width: 390px) {
+      .plans { grid-template-columns: 1fr; }
+      .plan-benefits { min-height: 0; }
+      .hero-meta { gap: 10px 14px; }
+      .hero-meta span { font-size: 7px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-field.full { grid-column: auto; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Fitness Club Gym home">
+        <img class="brand-mark" data-logo src="./fitness-club-gym-logo.png" alt="Fitness Club Gym logo" width="48" height="48">
+        <span class="brand-name"><span data-gym-name>Fitness Club Gym</span><small>Manish Nagar · Nagpur</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      <div class="nav-links" id="primary-nav">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#facilities">Facilities</a><a href="#programs">Programs</a><a href="#membership">Membership</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+        <a class="btn" href="#membership">Join now <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <span class="hero-photo-note">Preview photo · replace with club photography</span>
+      <div class="wrap hero-content">
+        <div class="hero-kicker"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span data-location-short>Manish Nagar · Nagpur</span></div>
+        <h1>Make strength<br>your <em>standard.</em></h1>
+        <p class="hero-copy" data-description>A focused space to move with intention, build strength and find your people. Your next chapter starts here in Manish Nagar.</p>
+        <div class="hero-actions">
+          <a class="btn" data-whatsapp-link href="https://wa.me/917447448030" target="_blank" rel="noopener">Enquire about membership <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn-outline" href="#facilities">Explore the club</a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i><strong data-location-short>Manish Nagar, Nagpur</strong></span>
+          <span><i class="fa-regular fa-clock" aria-hidden="true"></i><strong>Mon–Sat · 6 am–1 pm, 4–10 pm</strong></span>
+          <span><i class="fa-solid fa-star" aria-hidden="true"></i><strong><span data-rating>4.6</span> Google · <span data-review-count>266</span> reviews</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Gym highlights">
+      <div class="wrap stats-grid">
+        <div class="stat"><strong data-rating>4.6</strong><span>Google rating · <span data-review-count>266</span> reviews</span></div>
+        <div class="stat"><strong>2.1K</strong><span>Instagram followers</span></div>
+        <div class="stat"><strong>06<span style="font-size:.52em;letter-spacing:0">AM</span></strong><span>Morning opening time</span></div>
+        <div class="stat"><strong>6</strong><span>Days open each week</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <span class="eyebrow">The club</span>
+          <h2 class="section-title">Show up for yourself.<br><span class="serif">Stay for the energy.</span></h2>
+        </div>
+        <div class="about-copy reveal">
+          <p data-description>Fitness Club Gym is a neighbourhood training space built around consistency, good coaching and a community that keeps you moving. Whether your focus is building strength, improving stamina or simply making movement part of your week, the first step is yours.</p>
+          <p>With professional trainers, fitness equipment and an energetic workout environment, the club welcomes people at different stages of their fitness journey. Reach out to discuss the right way to get started.</p>
+          <div class="about-points">
+            <div class="about-point"><i class="fa-solid fa-check" aria-hidden="true"></i>Professional trainers</div>
+            <div class="about-point"><i class="fa-solid fa-check" aria-hidden="true"></i>Fitness equipment</div>
+            <div class="about-point"><i class="fa-solid fa-check" aria-hidden="true"></i>All fitness levels</div>
+            <div class="about-point"><i class="fa-solid fa-check" aria-hidden="true"></i>Manish Nagar location</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="facilities">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="eyebrow">Inside the club</span><h2 class="section-title">Room to <span class="serif">get stronger.</span></h2></div>
+          <p class="section-intro">The listing describes fitness equipment and professional trainers. Ask the team about specific equipment, amenities and accessibility before visiting.</p>
+        </div>
+        <div class="card-grid" id="facility-grid"></div>
+        <p class="sample-note">Facility images are illustrative stock photography, not verified photos of this gym. Specific equipment brands, studios, showers and other amenities have not been independently confirmed.</p>
+      </div>
+    </section>
+
+    <section class="section" id="programs">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="eyebrow">Training goals</span><h2 class="section-title">Your focus. <span class="serif">Your pace.</span></h2></div>
+          <p class="section-intro">These are common fitness goals, not a confirmed programme list. Contact the gym to check available coaching and services.</p>
+        </div>
+        <div class="card-grid programs" id="program-grid"></div>
+        <p class="sample-note">Programme names describe enquiry topics only. Confirm class schedules, personal training availability and services directly with the gym.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="membership">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="eyebrow">Membership</span><h2 class="section-title">Find your <span class="serif">way in.</span></h2></div>
+          <p class="section-intro">Membership pricing and package details aren’t published in the business information available. Ask the team for current rates and inclusions.</p>
+        </div>
+        <div class="plans" id="membership-grid"></div>
+        <p class="sample-note">All prices and benefit lists below are clearly labelled sample placeholders for layout preview only. They are not Fitness Club Gym offers or quotations; verify and replace before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section" id="trainers">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="eyebrow">Coaching team</span><h2 class="section-title">Guidance that <span class="serif">moves you.</span></h2></div>
+          <p class="section-intro">The business listing mentions professional trainers but doesn’t publish individual profiles. Enquire about trainer availability and experience.</p>
+        </div>
+        <div class="card-grid trainer-grid" id="trainer-grid"></div>
+        <p class="sample-note">Trainer cards are sample placeholders, not actual staff profiles. Replace with approved names, photos, qualifications and experience before launch.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="stories">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="eyebrow">Member journeys</span><h2 class="section-title">Progress is <span class="serif">personal.</span></h2></div>
+          <p class="section-intro">Every result belongs to the member who earned it. We’ll only feature real stories with the member’s permission.</p>
+        </div>
+        <div class="story-grid" id="story-grid"></div>
+        <p class="sample-note">No member results or transformation claims are presented as real. Replace the demo panels only with verified, permission-approved stories.</p>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="eyebrow">A closer look</span><h2 class="section-title">The work. <span class="serif">The atmosphere.</span></h2></div>
+          <p class="section-intro">A visual moodboard while official gym photos are gathered. Select any image to view it larger.</p>
+        </div>
+        <div class="gallery" id="gallery-grid"></div>
+        <p class="sample-note">Gallery photography is temporary stock imagery. It does not depict verified Fitness Club Gym facilities, staff or members.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="reviews">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="eyebrow">Google reviews</span><h2 class="section-title">Rated by the <span class="serif">community.</span></h2></div>
+          <p class="section-intro">See current member feedback directly on Google. The listing’s rating and review count can change over time.</p>
+        </div>
+        <div class="review-panel reveal">
+          <div class="review-score"><strong data-rating>4.6</strong><span class="rating-stars" aria-label="Google rating">★★★★★</span><span>Google rating · <span data-review-count>266</span> reviews</span></div>
+          <div class="review-copy"><h3>Read the reviews on Google</h3><p>We link straight to the business profile so you can read the original reviews and see the latest rating. No customer quotes are reproduced here.</p><a class="btn btn-dark" data-google-link href="https://share.google/Z4sPuYxQBDtTGiw8T" target="_blank" rel="noopener">View Google reviews <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Visit or say hello</span>
+          <h2 class="section-title">Meet us in<br><span class="serif">Manish Nagar.</span></h2>
+          <p class="section-intro">Call, message or come by to learn about current memberships and training. Please confirm hours before travelling.</p>
+          <div class="contact-list">
+            <div class="contact-row"><span class="contact-label">Address</span><span class="contact-value" data-address>1-4, Beltarodi Rd, Jai Durga Society 3, Shyam Nagar, Manish Nagar, Somalwada, Nagpur, Maharashtra 440037</span></div>
+            <div class="contact-row"><span class="contact-label">Phone</span><span class="contact-value"><a data-phone-link href="tel:+917447448030"><span data-phone-display>074474 48030</span></a></span></div>
+            <div class="contact-row"><span class="contact-label">WhatsApp</span><span class="contact-value"><a data-whatsapp-link href="https://wa.me/917447448030" target="_blank" rel="noopener">Message Fitness Club Gym</a></span></div>
+            <div class="contact-row"><span class="contact-label">Email</span><span class="contact-value" id="email-display">Not listed publicly — please call or WhatsApp</span></div>
+            <div class="contact-row"><span class="contact-label">Hours</span><span class="contact-value"><span class="hours-grid" id="hours-grid"></span><span class="sample-note">Hours may change; call ahead to confirm.</span></span></div>
+            <div class="contact-row"><span class="contact-label">Instagram</span><span class="contact-value"><a data-instagram-link href="https://www.instagram.com/fitnessclub_gym_ngp/" target="_blank" rel="noopener">@fitnessclub_gym_ngp</a></span></div>
+            <div class="contact-row"><span class="contact-label">Facebook</span><span class="contact-value" id="facebook-display">No verified Facebook profile found</span></div>
+          </div>
+          <div class="social-links">
+            <a data-instagram-link href="https://www.instagram.com/fitnessclub_gym_ngp/" target="_blank" rel="noopener" aria-label="Fitness Club Gym on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a data-google-link href="https://share.google/Z4sPuYxQBDtTGiw8T" target="_blank" rel="noopener" aria-label="Fitness Club Gym on Google Maps"><i class="fa-brands fa-google" aria-hidden="true"></i></a>
+          </div>
+          <form class="contact-form" id="enquiry-form">
+            <h3>Send an enquiry</h3>
+            <p>Complete this form to open WhatsApp with your message ready to review and send.</p>
+            <div class="form-grid">
+              <div class="form-field"><label for="visitor-name">Your name</label><input id="visitor-name" name="name" autocomplete="name" required minlength="2" maxlength="80" placeholder="Name"></div>
+              <div class="form-field"><label for="visitor-phone">Your phone</label><input id="visitor-phone" name="phone" type="tel" autocomplete="tel" required minlength="7" maxlength="20" placeholder="+91"></div>
+              <div class="form-field full"><label for="enquiry-topic">I'm interested in</label><select id="enquiry-topic" name="topic" required><option value="">Choose a topic</option><option>Membership plans</option><option>Book a gym visit</option><option>Training options</option><option>Opening hours</option><option>Other enquiry</option></select></div>
+              <div class="form-field full"><label for="enquiry-message">Message</label><textarea id="enquiry-message" name="message" maxlength="500" placeholder="What would you like to know?"></textarea></div>
+            </div>
+            <button class="btn" type="submit">Continue to WhatsApp <i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note">This website has no message-submission backend. WhatsApp will open with a pre-filled draft; your message is sent only if you choose to send it there.</p>
+          </form>
+        </div>
+        <div class="map-card reveal">
+          <iframe title="Google map of Fitness Club Gym in Manish Nagar, Nagpur" data-map-embed src="https://maps.google.com/maps?q=21.0927889,79.0701803&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <a class="map-cta" data-directions-link href="https://www.google.com/maps/dir/?api=1&destination=21.0927889%2C79.0701803" target="_blank" rel="noopener"><span><strong>Fitness Club Gym</strong><small>Manish Nagar · Nagpur</small></span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home"><img class="brand-mark" data-logo src="./fitness-club-gym-logo.png" alt="Fitness Club Gym logo" width="48" height="48"><span class="brand-name"><span data-gym-name>Fitness Club Gym</span><small>Manish Nagar · Nagpur</small></span></a>
+      <div class="footer-links"><a href="#about">About</a><a href="#membership">Membership</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a data-google-link href="https://share.google/Z4sPuYxQBDtTGiw8T" target="_blank" rel="noopener">Google listing</a></div>
+      <span>© <span id="year"></span> Fitness Club Gym</span>
+    </div>
+  </footer>
+
+  <div class="float-actions" aria-label="Quick actions">
+    <a class="float-action" data-whatsapp-link href="https://wa.me/917447448030" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+    <a class="float-action back-top" href="#home" aria-label="Back to top" id="back-to-top" hidden><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+  </div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close image"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <img alt="" src="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script>
+    /* Replace sample entries and clearly marked placeholders before publishing. */
+    const GYM_CONFIG = {
+      name: "FITNESS CLUB GYM GYM IN MANISH NAGAR",
+      displayName: "Fitness Club Gym",
+      tagline: "Your training ground in Manish Nagar, Nagpur",
+      description: "Fitness Club Gym welcomes members of all fitness levels with fitness equipment, professional trainers and an energetic workout environment. The listing describes support for goals including weight loss, stamina, muscle gain and staying active.",
+      logo: "./fitness-club-gym-logo.png",
+      phone: "+917447448030",
+      phoneDisplay: "074474 48030",
+      whatsapp: "917447448030",
+      email: "", // No public email was found. Add only after verification.
+      address: "1-4, Beltarodi Rd, Jai Durga Society 3, Shyam Nagar, Manish Nagar, Somalwada, Nagpur, Maharashtra 440037",
+      latitude: 21.0927889,
+      longitude: 79.0701803,
+      locationShort: "Manish Nagar · Nagpur",
+      openingHours: [
+        { days: "Monday", hours: "6:00 am–1:00 pm, 4:00 pm–10:00 pm" },
+        { days: "Tuesday", hours: "6:00 am–1:00 pm, 4:00 pm–10:00 pm" },
+        { days: "Wednesday", hours: "6:00 am–1:00 pm, 4:00 pm–10:00 pm" },
+        { days: "Thursday", hours: "6:00 am–1:00 pm, 4:00 pm–10:00 pm" },
+        { days: "Friday", hours: "6:00 am–1:00 pm, 4:00 pm–10:00 pm" },
+        { days: "Saturday", hours: "6:00 am–1:00 pm, 4:00 pm–10:00 pm" },
+        { days: "Sunday", hours: "Closed" }
+      ],
+      googleRating: "4.6",
+      googleReviewCount: 266,
+      socialLinks: {
+        instagram: "https://www.instagram.com/fitnessclub_gym_ngp/",
+        facebook: "" // No verified Facebook profile was found.
+      },
+      googleBusinessUrl: "https://share.google/Z4sPuYxQBDtTGiw8T",
+      googleMapsUrl: "https://www.google.com/maps/place/FITNESS+CLUB+GYM+GYM+IN+MANISH+NAGAR/@21.0927889,79.0701803,17z",
+      membershipPlans: [
+        { name: "Monthly", duration: "1 month", price: "₹X,XXX", sample: true, benefits: ["Replace with confirmed membership inclusions", "Confirm access and training terms"] },
+        { name: "Quarterly", duration: "3 months", price: "₹X,XXX", sample: true, featured: true, benefits: ["Replace with confirmed membership inclusions", "Confirm package validity and terms"] },
+        { name: "Half-yearly", duration: "6 months", price: "₹X,XXX", sample: true, benefits: ["Replace with confirmed membership inclusions", "Confirm package validity and terms"] },
+        { name: "Annual", duration: "12 months", price: "₹X,XXX", sample: true, benefits: ["Replace with confirmed membership inclusions", "Confirm package validity and terms"] }
+      ],
+      facilities: [
+        { title: "Fitness equipment", description: "The business listing mentions fitness equipment. Ask the team which equipment is available.", image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=82", alt: "Illustrative photo of gym training equipment", verified: true },
+        { title: "Trainer support", description: "Professional trainers are mentioned in the business listing. Contact the gym to confirm current availability.", image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=82", alt: "Illustrative photo of a trainer assisting during a workout", verified: true },
+        { title: "Visit the club", description: "See the space for yourself. Ask about equipment, amenities and a suitable time to visit.", image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=82", alt: "Illustrative photo of a gym interior", verified: false }
+      ],
+      programs: [
+        { title: "Weight training", icon: "fa-dumbbell", description: "Ask about resistance training options and how the team can support your goals.", verified: false },
+        { title: "Weight management", icon: "fa-person-running", description: "The listing mentions weight loss as a goal. Enquire about suitable coaching and support.", verified: true },
+        { title: "Muscle building", icon: "fa-bolt", description: "The listing mentions muscle gain. Discuss your goals and training approach with the team.", verified: true },
+        { title: "Personal training", icon: "fa-user-check", description: "Trainers are mentioned in the listing; one-to-one sessions and availability are unconfirmed.", verified: false },
+        { title: "Functional fitness", icon: "fa-heart-pulse", description: "A sample enquiry category only. Check directly whether functional training is offered.", verified: false },
+        { title: "Strength & conditioning", icon: "fa-chart-line", description: "Discuss strength and stamina goals with the gym. Specific programmes are not listed.", verified: false }
+      ],
+      trainers: [
+        { name: "Trainer profile placeholder", specialty: "Add verified specialisation", experience: "Add verified experience and certifications", image: "https://images.unsplash.com/photo-1534368270820-9de3d8053204?auto=format&fit=crop&w=750&q=82", alt: "Sample trainer portrait, not a Fitness Club Gym staff member" },
+        { name: "Trainer profile placeholder", specialty: "Add verified specialisation", experience: "Add verified experience and certifications", image: "https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=750&q=82", alt: "Sample trainer portrait, not a Fitness Club Gym staff member" },
+        { name: "Trainer profile placeholder", specialty: "Add verified specialisation", experience: "Add verified experience and certifications", image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=750&q=82", alt: "Sample training photo, not a Fitness Club Gym trainer" }
+      ],
+      testimonials: [
+        { title: "Member story placeholder", description: "Replace with a genuine member story and approved photo. No result or quote is represented as real.", label: "Demo placeholder · not a real testimonial" },
+        { title: "Progress story placeholder", description: "Add a member-approved account of their experience. Include only accurate, consented details.", label: "Demo placeholder · no results claimed" }
+      ],
+      galleryImages: [
+        { title: "The training floor", image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=85", alt: "Illustrative stock photo of a gym floor" },
+        { title: "Strength training", image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=850&q=82", alt: "Illustrative stock photo of strength training" },
+        { title: "Train with purpose", image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=850&q=82", alt: "Illustrative stock photo of personal training" },
+        { title: "Move every day", image: "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=850&q=82", alt: "Illustrative stock photo of a workout" },
+        { title: "Build your strength", image: "https://images.unsplash.com/photo-1579758629938-03607ccdbaba?auto=format&fit=crop&w=850&q=82", alt: "Illustrative stock photo of weight training" }
+      ],
+      canonicalUrl: "https://YOUR-DOMAIN.example/",
+      imagePlaceholderNote: "Replace all stock images with owner-approved photographs before presenting them as the gym's own."
+    };
+
+    const byId = (id) => document.getElementById(id);
+    const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    })[char]);
+    const waUrl = (message) => `https://wa.me/${GYM_CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
+    const contactMessage = (topic) => `Hi ${GYM_CONFIG.displayName}, I'd like to enquire about ${topic}.`;
+    const queryParams = `q=${encodeURIComponent(`${GYM_CONFIG.latitude},${GYM_CONFIG.longitude}`)}`;
+    const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${GYM_CONFIG.latitude}%2C${GYM_CONFIG.longitude}`;
+    const mapEmbedUrl = `https://maps.google.com/maps?${queryParams}&z=15&output=embed`;
+
+    function renderBusinessInfo() {
+      document.title = `${GYM_CONFIG.displayName} | Manish Nagar, Nagpur`;
+      document.querySelector('link[rel="canonical"]').href = GYM_CONFIG.canonicalUrl;
+      document.querySelectorAll("[data-gym-name]").forEach((el) => { el.textContent = GYM_CONFIG.displayName; });
+      document.querySelectorAll("[data-logo]").forEach((el) => { el.src = GYM_CONFIG.logo; });
+      document.querySelectorAll("[data-description]").forEach((el) => { el.textContent = GYM_CONFIG.description; });
+      document.querySelectorAll("[data-location-short]").forEach((el) => { el.textContent = GYM_CONFIG.locationShort; });
+      document.querySelectorAll("[data-rating]").forEach((el) => { el.textContent = GYM_CONFIG.googleRating; });
+      document.querySelectorAll("[data-review-count]").forEach((el) => { el.textContent = GYM_CONFIG.googleReviewCount; });
+      document.querySelectorAll("[data-address]").forEach((el) => { el.textContent = GYM_CONFIG.address; });
+      document.querySelectorAll("[data-phone-display]").forEach((el) => { el.textContent = GYM_CONFIG.phoneDisplay; });
+      document.querySelectorAll("[data-phone-link]").forEach((el) => { el.href = `tel:${GYM_CONFIG.phone}`; });
+      document.querySelectorAll("[data-whatsapp-link]").forEach((el) => { el.href = waUrl(contactMessage("membership")); });
+      document.querySelectorAll("[data-instagram-link]").forEach((el) => { el.href = GYM_CONFIG.socialLinks.instagram; });
+      document.querySelectorAll("[data-google-link]").forEach((el) => { el.href = GYM_CONFIG.googleBusinessUrl; });
+      document.querySelectorAll("[data-directions-link]").forEach((el) => { el.href = directionsUrl; });
+      document.querySelectorAll("[data-map-embed]").forEach((el) => { el.src = mapEmbedUrl; });
+      byId("year").textContent = new Date().getFullYear();
+
+      const email = byId("email-display");
+      if (GYM_CONFIG.email) {
+        email.innerHTML = `<a href="mailto:${escapeHtml(GYM_CONFIG.email)}">${escapeHtml(GYM_CONFIG.email)}</a>`;
+      }
+      const facebook = byId("facebook-display");
+      if (GYM_CONFIG.socialLinks.facebook) {
+        facebook.innerHTML = `<a href="${escapeHtml(GYM_CONFIG.socialLinks.facebook)}" target="_blank" rel="noopener">Visit Facebook profile</a>`;
+        document.querySelector(".social-links").insertAdjacentHTML("beforeend", `<a href="${escapeHtml(GYM_CONFIG.socialLinks.facebook)}" target="_blank" rel="noopener" aria-label="Fitness Club Gym on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>`);
+      }
+      byId("hours-grid").innerHTML = GYM_CONFIG.openingHours.map((item) =>
+        `<span>${escapeHtml(item.days)}</span><span class="${item.hours === "Closed" ? "closed" : ""}">${escapeHtml(item.hours)}</span>`
+      ).join("");
+    }
+
+    function renderCards() {
+      byId("facility-grid").innerHTML = GYM_CONFIG.facilities.map((item, index) => `
+        <article class="image-card reveal">
+          <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt)}" loading="lazy" width="900" height="700">
+          <div class="image-card-content">
+            <span class="card-num">${String(index + 1).padStart(2, "0")} / ${item.verified ? "LISTING DETAIL" : "VISIT & EXPLORE"}</span>
+            <h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.description)}</p>
+          </div>
+        </article>`).join("");
+
+      byId("program-grid").innerHTML = GYM_CONFIG.programs.map((item) => `
+        <article class="program-card reveal">
+          <i class="fa-solid ${escapeHtml(item.icon)}" aria-hidden="true"></i>
+          <h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.description)}</p>
+        </article>`).join("");
+
+      byId("membership-grid").innerHTML = GYM_CONFIG.membershipPlans.map((plan) => `
+        <article class="plan-card reveal ${plan.featured ? "featured" : ""}">
+          ${plan.featured ? '<span class="plan-badge">Sample highlight</span>' : ""}
+          <h3>${escapeHtml(plan.name)}</h3><p class="plan-duration">${escapeHtml(plan.duration)}</p>
+          <p class="plan-price">${escapeHtml(plan.price)} <small>INR</small></p>
+          <p class="plan-label">${plan.sample ? "Sample price · replace before publishing" : "Confirm current pricing"}</p>
+          <ul class="plan-benefits">${plan.benefits.map((benefit) => `<li><i class="fa-solid fa-check" aria-hidden="true"></i>${escapeHtml(benefit)}</li>`).join("")}</ul>
+          <a class="btn btn-dark" href="${waUrl(contactMessage(`${plan.duration} membership pricing and inclusions`))}" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </article>`).join("");
+
+      byId("trainer-grid").innerHTML = GYM_CONFIG.trainers.map((trainer) => `
+        <article class="trainer-card reveal">
+          <img src="${escapeHtml(trainer.image)}" alt="${escapeHtml(trainer.alt)}" loading="lazy" width="750" height="750">
+          <div class="trainer-info"><span class="tag">Sample profile · replace</span><h3>${escapeHtml(trainer.name)}</h3><p>${escapeHtml(trainer.specialty)}<br>${escapeHtml(trainer.experience)}</p></div>
+        </article>`).join("");
+
+      byId("story-grid").innerHTML = GYM_CONFIG.testimonials.map((story) => `
+        <article class="story-card reveal"><div><span class="story-mark" aria-hidden="true">“</span><h3>${escapeHtml(story.title)}</h3><p>${escapeHtml(story.description)}</p></div><span class="tag">${escapeHtml(story.label)}</span></article>`
+      ).join("");
+
+      byId("gallery-grid").innerHTML = GYM_CONFIG.galleryImages.map((item, index) => `
+        <button class="gallery-item reveal" type="button" data-gallery-index="${index}" aria-label="View image: ${escapeHtml(item.title)}">
+          <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt)}" loading="lazy" width="1000" height="700">
+          <span>${escapeHtml(item.title)} <i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+        </button>`).join("");
+    }
+
+    function setupInteractions() {
+      const header = document.querySelector(".site-header");
+      const backTop = byId("back-to-top");
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = byId("primary-nav");
+      const lightbox = byId("lightbox");
+      const lightboxImage = lightbox.querySelector("img");
+      const lightboxCaption = lightbox.querySelector(".lightbox-caption");
+      let previousFocus = null;
+
+      const updateScrollUi = () => {
+        header.classList.toggle("scrolled", window.scrollY > 8);
+        backTop.hidden = window.scrollY < 500;
+      };
+      updateScrollUi();
+      window.addEventListener("scroll", updateScrollUi, { passive: true });
+
+      menuToggle.addEventListener("click", () => {
+        const open = menuToggle.getAttribute("aria-expanded") !== "true";
+        menuToggle.setAttribute("aria-expanded", String(open));
+        menuToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+        menuToggle.innerHTML = `<i class="fa-solid ${open ? "fa-xmark" : "fa-bars"}" aria-hidden="true"></i>`;
+        navLinks.classList.toggle("open", open);
+      });
+      navLinks.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+      }));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeLightbox();
+      });
+
+      function openLightbox(item) {
+        previousFocus = document.activeElement;
+        lightboxImage.src = item.image;
+        lightboxImage.alt = item.alt;
+        lightboxCaption.textContent = item.title;
+        lightbox.hidden = false;
+        document.body.classList.add("no-scroll");
+        lightbox.querySelector(".lightbox-close").focus();
+      }
+      function closeLightbox() {
+        if (lightbox.hidden) return;
+        lightbox.hidden = true;
+        lightboxImage.removeAttribute("src");
+        document.body.classList.remove("no-scroll");
+        if (previousFocus) previousFocus.focus();
+      }
+      byId("gallery-grid").addEventListener("click", (event) => {
+        const button = event.target.closest("[data-gallery-index]");
+        if (button) openLightbox(GYM_CONFIG.galleryImages[Number(button.dataset.galleryIndex)]);
+      });
+      lightbox.querySelector(".lightbox-close").addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (event) => { if (event.target === lightbox) closeLightbox(); });
+
+      const form = byId("enquiry-form");
+      const phoneInput = byId("visitor-phone");
+      const validatePhone = () => {
+        const value = phoneInput.value.trim();
+        const digitCount = (value.match(/\d/g) || []).length;
+        phoneInput.setCustomValidity(value && (!/^[0-9+() .-]{7,20}$/.test(value) || digitCount < 7 || digitCount > 15)
+          ? "Enter a phone number using 7 to 20 digits, spaces or + ( ) . - characters."
+          : "");
+      };
+      phoneInput.addEventListener("input", validatePhone);
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const status = byId("form-status");
+        status.textContent = "";
+        validatePhone();
+        if (!form.reportValidity()) return;
+        const formData = new FormData(form);
+        const message = [
+          `Hi ${GYM_CONFIG.displayName},`,
+          `My name is ${String(formData.get("name")).trim()}.`,
+          `My phone number is ${String(formData.get("phone")).trim()}.`,
+          `I'm interested in: ${String(formData.get("topic")).trim()}.`,
+          String(formData.get("message")).trim() ? `Message: ${String(formData.get("message")).trim()}` : ""
+        ].filter(Boolean).join("\n");
+        status.textContent = "WhatsApp is opening with your enquiry as a draft. Review and send it in WhatsApp.";
+        window.open(waUrl(message), "_blank", "noopener,noreferrer");
+      });
+
+      const revealItems = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const observer = new IntersectionObserver((entries, currentObserver) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              currentObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach((item) => observer.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add("visible"));
+      }
+    }
+
+    renderBusinessInfo();
+    renderCards();
+    setupInteractions();
+
+    const localBusinessData = {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": GYM_CONFIG.displayName,
+      "description": GYM_CONFIG.description,
+      "telephone": GYM_CONFIG.phone,
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1-4, Beltarodi Rd, Jai Durga Society 3, Shyam Nagar, Manish Nagar, Somalwada",
+        "addressLocality": "Nagpur",
+        "addressRegion": "Maharashtra",
+        "postalCode": "440037",
+        "addressCountry": "IN"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": GYM_CONFIG.latitude, "longitude": GYM_CONFIG.longitude },
+      "openingHoursSpecification": GYM_CONFIG.openingHours.filter((item) => item.hours !== "Closed").flatMap((item) => [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": `https://schema.org/${item.days}`, "opens": "06:00", "closes": "13:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": `https://schema.org/${item.days}`, "opens": "16:00", "closes": "22:00" }
+      ]),
+      "aggregateRating": { "@type": "AggregateRating", "ratingValue": GYM_CONFIG.googleRating, "reviewCount": GYM_CONFIG.googleReviewCount },
+      "sameAs": [GYM_CONFIG.socialLinks.instagram].filter(Boolean)
+    };
+    const structuredData = document.createElement("script");
+    structuredData.type = "application/ld+json";
+    structuredData.textContent = JSON.stringify(localBusinessData);
+    document.head.appendChild(structuredData);
+  </script>
+</body>
+</html>
